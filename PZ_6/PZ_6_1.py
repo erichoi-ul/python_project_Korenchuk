@@ -20,5 +20,5 @@ for i in range(n//2):
 
 if n % 2 != 0:
     b.append(a[n // 2])
-    
-print(b)
+
+print("Элементы в порядке A1, AN, A2, AN-1, A3, AN-2, .... : ", b)
