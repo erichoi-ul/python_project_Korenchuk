@@ -17,4 +17,4 @@ elif len(likes) == 2:
 elif len(likes) == 3:
     print(likes[0] + ", " + likes[1] + " and " + likes[2] + " liked this video")
 else:
-    print(likes[0] + ", " + likes[1] + " and " + str(others_count) + "others liked this video")
+    print(likes[0] + ", " + likes[1] + " and " + str(others_count) + " others liked this video")
